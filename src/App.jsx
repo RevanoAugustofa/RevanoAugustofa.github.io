@@ -10,6 +10,11 @@ import osBasics from './assets/img/Operating_Systems_Basics_Badge20240705-7-bhbv
 import clmsCert from './assets/img/clmsCertificate (1)-1.png'
 import mtcnaCert from './assets/img/MTCNA.jpg'
 
+import imgLazisnu from './assets/img/gambar_lazisnu.webp'
+import imgKlinik from './assets/img/gambar_klinik.webp'
+import imgTugasAkhir from './assets/img/gambar_sistempengelolaantugasakhir.webp'
+import imgAkreditasi from './assets/img/gambar_sistemakreditasi.webp'
+
 const ArrowIcon = () => (
   <svg
     className="arrow-icon"
@@ -33,6 +38,7 @@ const experiences = [
     role: 'Fullstack Developer',
     company: 'NuCare Lazisnu Cilacap',
     url: 'https://lazisnucilacap.com/',
+    image: imgLazisnu,
     description: 'Membangun arsitektur frontend berperforma tinggi, design system internal, dan animasi interaktif responsif.',
     tech: ['Laravel','PHP','Livewire', 'Tailwind'],
   },
@@ -44,6 +50,7 @@ const sideProjects = [
     title: 'Website Klinik',
     tagline: 'Minimalist offline-first task tracker',
     url: 'https://klinik-seven-silk.vercel.app/',
+    image: imgKlinik,
     icon: '✦',
     description: 'Aplikasi pencatatan tugas ultra-cepat berbasis keyboard navigation dengan sinkronisasi instan lokal.',
     tech: ['React', 'Vite'],
@@ -52,7 +59,8 @@ const sideProjects = [
     year: '2026',
     title: 'Sistem Pengelolaan Tugas Akhir',
     tagline: 'Accessible UI primitives',
-    url: 'https://github.com',
+    // url: '',
+    image: imgTugasAkhir,
     icon: '✦',
     description: 'Koleksi komponen UI modern dan accessible untuk web modern dengan micro-interactions elegan.',
     tech: ['Flutter', 'Laravel','Mysql','Firebase'],
@@ -61,7 +69,8 @@ const sideProjects = [
     year: '2026',
     title: 'Sistem Akreditasi',
     tagline: 'Real-time performance metrics',
-    url: 'https://github.com',
+    // url: '',
+    image: imgAkreditasi,
     icon: '✦',
     description: 'Dashboard analitik interaktif untuk memonitor metrik performa aplikasi web secara real-time.',
     tech: ['Laravel', 'Chart.js', 'Livewire', 'Javascript', 'Mysql'],
@@ -70,7 +79,7 @@ const sideProjects = [
     year: '2025',
     title: 'Donatip (Platform Donasi)',
     tagline: 'Real-time performance metrics',
-    url: 'https://github.com',
+    // url: '',
     icon: '✦',
     description: 'Dashboard analitik interaktif untuk memonitor metrik performa aplikasi web secara real-time.',
     tech: ['Next.js', 'Chart.js', 'Supabase'],
@@ -238,6 +247,16 @@ function App() {
               >
                 <div className="item-date">{exp.period}</div>
                 <div className="item-main">
+                  {exp.image && (
+                    <div className="item-thumb-wrapper">
+                      <img
+                        src={exp.image}
+                        alt={`${exp.company} preview`}
+                        className="item-thumb-img"
+                        loading="lazy"
+                      />
+                    </div>
+                  )}
                   <div className="item-header">
                     <span className="item-title">
                       {exp.role} – {exp.company}
@@ -272,7 +291,18 @@ function App() {
               >
                 <div className="item-date">{proj.year}</div>
                 <div className="item-main">
-                  <div className="project-icon-box">{proj.icon}</div>
+                  {proj.image ? (
+                    <div className="item-thumb-wrapper">
+                      <img
+                        src={proj.image}
+                        alt={`${proj.title} preview`}
+                        className="item-thumb-img"
+                        loading="lazy"
+                      />
+                    </div>
+                  ) : (
+                    <div className="project-icon-box">{proj.icon}</div>
+                  )}
                   <div className="item-header">
                     <span className="item-title">{proj.title}</span>
                     <ArrowIcon />

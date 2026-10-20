@@ -72,7 +72,7 @@ const experiences = [
     company: 'NuCare Lazisnu Cilacap',
     url: 'https://lazisnucilacap.com/',
     image: imgLazisnu,
-    description: 'Membangun arsitektur frontend berperforma tinggi, design system internal, dan animasi interaktif responsif.',
+    description: 'Mengoptimmalisasi website arsitektur frontend berperforma tinggi, design system internal, dan animasi interaktif responsif.',
     tech: ['Laravel','PHP','Livewire', 'Tailwind'],
   },
 ]
@@ -85,27 +85,27 @@ const sideProjects = [
     url: 'https://klinik-seven-silk.vercel.app/',
     image: imgKlinik,
     icon: '✦',
-    description: 'Aplikasi pencatatan tugas ultra-cepat berbasis keyboard navigation dengan sinkronisasi instan lokal.',
+    description: 'Membangun landing page untuk klinik Gigi, menampilkan informasi layanan, jadwal dokter, dan kontak dengan tampilan yang bersih dan responsif.',
     tech: ['React', 'Vite'],
   },
   {
     year: '2026',
-    title: 'Sistem Pengelolaan Tugas Akhir',
+    title: 'Sistem Pengelolaan Tugas Akhir Jurusan Komputer dan Bisnis PNC',
     tagline: 'Accessible UI primitives',
     // url: '',
     image: imgTugasAkhir,
     icon: '✦',
-    description: 'Koleksi komponen UI modern dan accessible untuk web modern dengan micro-interactions elegan.',
+    description: 'Membangun sistem informasi pengelolaan tugas akhir mahasiswa Jurusan Komputer dan Bisnis PNC berbasis mobile, mencakup pengajuan judul, bimbingan, hingga penjadwalan sidang secara digital.',
     tech: ['Flutter', 'Laravel','Mysql','Firebase'],
   },
   {
     year: '2026',
-    title: 'Sistem Akreditasi',
+    title: 'Sistem Akreditasi Jurusan Komputer dan Bisnis PNC',
     tagline: 'Real-time performance metrics',
     // url: '',
     image: imgAkreditasi,
     icon: '✦',
-    description: 'Dashboard analitik interaktif untuk memonitor metrik performa aplikasi web secara real-time.',
+    description: 'Membangun sistem pengelolaan data akreditasi Jurusan Komputer dan Bisnis PNC, dilengkapi visualisasi data interaktif untuk memudahkan pelaporan dan monitoring standar akreditasi.',
     tech: ['Laravel', 'Chart.js', 'Livewire', 'Javascript', 'Mysql'],
   },
   // {
@@ -345,7 +345,7 @@ function App() {
                   )}
                   <div className="item-header">
                     <span className="item-title">
-                      {exp.role} – {exp.company}
+                      {exp.role} � {exp.company}
                     </span>
                     {exp.url && <ArrowIcon />}
                   </div>
@@ -486,7 +486,7 @@ function App() {
                           loading="lazy"
                         />
                         <div className="carousel-overlay">
-                          <span>Lihat Gambar ↗</span>
+                          <span>Lihat Gambar ?</span>
                         </div>
                       </div>
                       <div className="carousel-card-footer">
@@ -540,7 +540,7 @@ function App() {
 
         {/* Footer */}
         <footer className="footer-note">
-          <span>&copy; {new Date().getFullYear()} • Crafted with care</span>
+          <span>&copy; {new Date().getFullYear()} � Crafted with care</span>
           <span>Cilacap, Central Java</span>
         </footer>
       </main>
@@ -569,7 +569,7 @@ function App() {
                 className="modal-close-btn"
                 onClick={() => setSelectedCert(null)}
               >
-                Tutup ✕
+                Tutup ?
               </button>
             </div>
           </div>

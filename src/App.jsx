@@ -1,4 +1,4 @@
-import React from 'react'
+﻿import React from 'react'
 import bnspJmp from './assets/img/BNSP JMP-1.png'
 import bnspJwd from './assets/img/BNSP JWD-1.png'
 import sertifikatJwd1 from './assets/img/Sertifikat_REVANO AUGUSTOFA_Junior Web Developer-1.png'
@@ -526,9 +526,11 @@ function App() {
                 rel="noreferrer"
                 className="social-btn"
               >
-                <span className="social-label">{item.label}</span>
+                <span className="social-label">
+                  {item.icon && React.createElement(item.icon)}
+                  {item.label}
+                </span>
                 <span className="social-value">
-                  {item.handle}
                   <ArrowIcon />
                 </span>
               </a>

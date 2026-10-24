@@ -78,16 +78,7 @@ const experiences = [
 ]
 
 const sideProjects = [
-  {
-    year: '2026',
-    title: 'Website Klinik',
-    tagline: 'Minimalist offline-first task tracker',
-    url: 'https://klinik-seven-silk.vercel.app/',
-    image: imgKlinik,
-    icon: '✦',
-    description: 'Membangun landing page untuk klinik Gigi, menampilkan informasi layanan, jadwal dokter, dan kontak dengan tampilan yang bersih dan responsif.',
-    tech: ['React', 'Vite'],
-  },
+
   {
     year: '2026',
     title: 'Sistem Pengelolaan Tugas Akhir Jurusan Komputer dan Bisnis PNC',
@@ -108,15 +99,27 @@ const sideProjects = [
     description: 'Membangun sistem pengelolaan data akreditasi Jurusan Komputer dan Bisnis PNC, dilengkapi visualisasi data interaktif untuk memudahkan pelaporan dan monitoring standar akreditasi.',
     tech: ['Laravel', 'Chart.js', 'Livewire', 'Javascript', 'Mysql'],
   },
-  // {
-  //   year: '2025',
-  //   title: 'Donatip (Platform Donasi)',
-  //   tagline: 'Real-time performance metrics',
-  //   // url: '',
-  //   icon: '✦',
-  //   description: 'Dashboard analitik interaktif untuk memonitor metrik performa aplikasi web secara real-time.',
-  //   tech: ['Next.js', 'Chart.js', 'Supabase'],
-  // },
+  {
+    year: '2026',
+    title: 'Website Klinik',
+    tagline: 'Minimalist offline-first task tracker',
+    url: 'https://klinik-seven-silk.vercel.app/',
+    image: imgKlinik,
+    icon: '✦',
+    description: 'Membangun landing page klinik Gigi, menampilkan informasi layanan, jadwal dokter, dan kontak dengan tampilan yang bersih dan responsif.',
+    tech: ['React', 'Vite'],
+  },
+  {
+    year: '2026',
+    title: 'Website Inventori Bengkel',
+    tagline: 'Minimalist offline-first task tracker',
+    // url: 'https://klinik-seven-silk.vercel.app/',
+    // image: imgKlinik,
+    icon: '✦',
+    description: 'in progress.',
+    tech: ['React', 'Node', 'supabase'],
+  },
+
 ]
 // const others =[
 //    {
@@ -345,7 +348,7 @@ function App() {
                   )}
                   <div className="item-header">
                     <span className="item-title">
-                      {exp.role} � {exp.company}
+                      {exp.role} - {exp.company}
                     </span>
                     {exp.url && <ArrowIcon />}
                   </div>
@@ -540,7 +543,7 @@ function App() {
 
         {/* Footer */}
         <footer className="footer-note">
-          <span>&copy; {new Date().getFullYear()} � Crafted with care</span>
+          <span>&copy; {new Date().getFullYear()} &bull; Crafted with care</span>
           <span>Cilacap, Central Java</span>
         </footer>
       </main>

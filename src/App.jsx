@@ -59,35 +59,45 @@ const ArrowUpRight = () => (
 // Data
 const projects = [
   {
-    year: '2026',
+    // year: '2026',
+    
+    title: 'Website NuCare Lazisnu Cilacap',
+    category: 'Website',
+    url: 'https://lazisnucilacap.com/',
+    image: imgLazisnu,
+    description: 'Mengoptimmalisasi website arsitektur frontend dan backend web, design system internal, dan animasi interaktif responsif.',
+    tech: ['Laravel','PHP','Livewire', 'Tailwind', 'MySQL'],
+  },
+  {
+    // year: '2026',
     title: 'Sistem Pengelolaan Tugas Akhir PNC',
     category: 'Mobile Application',
     url: '',
     image: imgTugasAkhir,
-    description: 'Aplikasi Android pengelolaan bimbingan skripsi dan penjadwalan sidang secara terpadu untuk Jurusan Komputer dan Bisnis.',
+    description: 'Membangun sistem informasi pengelolaan tugas akhir mahasiswa Jurusan Komputer dan Bisnis PNC berbasis mobile, mencakup pengajuan judul, bimbingan, hingga penjadwalan sidang secara digital.',
     tech: ['Flutter', 'Laravel', 'MySQL', 'Firebase'],
   },
   {
-    year: '2026',
+    // year: '2026',
     title: 'Sistem Akreditasi Jurusan PNC',
     category: 'Data Dashboard',
     url: '',
     image: imgAkreditasi,
-    description: 'Platform analitik pengelolaan berkas akreditasi dengan visualisasi performa real-time dan monitoring matriks penilaian.',
+    description: 'Membangun sistem pengelolaan data akreditasi Jurusan Komputer dan Bisnis PNC, dilengkapi visualisasi data interaktif untuk memudahkan pelaporan dan monitoring standar akreditasi.',
     tech: ['Laravel', 'Livewire', 'Chart.js', 'MySQL'],
   },
   {
-    year: '2026',
+    // year: '2026',
     title: 'Website Klinik Gigi',
     category: 'Interactive Web',
     url: 'https://klinik-seven-silk.vercel.app/',
     image: imgKlinik,
-    description: 'Antarmuka digital modern untuk klinik kesehatan gigi yang menyajikan jadwal dokter, layanan, dan booking reservasi.',
-    tech: ['React', 'Vite', 'CSS3'],
+    description: 'Membangun landing page klinik Gigi, menampilkan informasi layanan, jadwal dokter, dan kontak dengan tampilan yang bersih dan responsif.',
+    tech: ['React', 'Vite', 'CSS'],
   },
   {
-    year: '2026',
-    title: 'Website Inventori Bengkel',
+    // year: '2026',
+    title: 'Inventori Bengkel',
     category: 'Management System',
     url: '',
     image: null,
@@ -407,7 +417,7 @@ function App() {
                     ) : (
                       <div className="aww-project-placeholder">✦</div>
                     )}
-                    <span className="aww-project-meta-pill">{proj.year}</span>
+                    {/* <span className="aww-project-meta-pill">{proj.year}</span> */}
                   </div>
 
                   <div className="aww-project-info">
@@ -448,7 +458,7 @@ function App() {
             <div className="section-head">
               <div>
                 <span className="section-tag">[ 03 ] Perjalanan Karir</span>
-                <h2 className="section-title">Pengalaman Kerja</h2>
+                <h2 className="section-title">Pengalaman</h2>
               </div>
               <span className="section-count">03 / 05</span>
             </div>
@@ -456,7 +466,7 @@ function App() {
             <div className="experience-clean-list">
               <div className="experience-row">
                 <div className="exp-period-col">
-                  <div>2025</div>
+                  <div>Agustus - Desember 2025</div>
                   <span className="exp-badge">Magang / Internship</span>
                 </div>
 
@@ -471,7 +481,7 @@ function App() {
                     NuCare Lazisnu Cilacap <ArrowUpRight />
                   </a>
                   <p className="exp-desc">
-                    Mengoptimalkan arsitektur frontend web berkinerja tinggi, menerapkan design system internal, integrasi database, dan mengimplementasikan fitur manajemen pelaporan responsif.
+                    Mengoptimalkan arsitektur frontend  dan backend web, menerapkan design system internal, integrasi database, dan mengimplementasikan fitur manajemen pelaporan responsif.
                   </p>
                   <div className="aww-pills">
                     <span className="aww-pill">Laravel</span>
@@ -480,6 +490,53 @@ function App() {
                     <span className="aww-pill">Tailwind CSS</span>
                     <span className="aww-pill">MySQL</span>
                   </div>
+                </div>
+              </div>
+
+              {/* tefa */}
+              <div className="experience-row">
+                <div className="exp-period-col">
+                  <div>November 2023 - Januari 2025</div>
+                  <span className="exp-badge">Teaching Factory (TeFa)</span>
+                </div>
+
+                <div className="exp-main-col">
+                  <h3>Multimedia</h3>
+                  <a
+                    // href="https://lazisnucilacap.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="exp-company-link"
+                  >
+                  RSI Fatimah Cilacap (Teaching Factory JKB)
+                  </a>
+                  <p className="exp-desc">
+                  Membuat desain leafet dan konten Instagram berdasarkan kebutuhan dan arahan klien.  
+                  </p>
+                </div>
+              </div>
+
+              {/* protic */}
+              <div className="experience-row">
+                <div className="exp-period-col">
+                  <div>Januari 2025 - Agustus 2025</div>
+                  <span className="exp-badge">Ormawa Protic</span>
+                </div>
+
+                <div className="exp-main-col">
+                  <h3>Kominfo</h3>
+                  <a
+                    // href="https://lazisnucilacap.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="exp-company-link"
+                  >
+                  PROTIC (Programmer Technology Informatic Club) Politeknik Negeri Cilacap
+                  </a>
+                  <p className="exp-desc">
+                    Membuat desain serta membuat konten video singkat bertema VTuber untuk mendukung publikasi dan
+                    penyampaian informasi teknologi. 
+                  </p>
                 </div>
               </div>
             </div>
@@ -580,7 +637,7 @@ function App() {
                   Mari wujudkan <br /> ide berikutnya.
                 </h2>
                 <p className="contact-subtext">
-                  Terbuka untuk posisi Full-time, Contract, maupun Project-based Freelance.
+                  Selalu terbuka untuk kolaborasi, diskusi proyek, atau peluang profesional baru.
                 </p>
               </div>
 

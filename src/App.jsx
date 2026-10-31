@@ -89,7 +89,7 @@ const projects = [
   {
     // year: '2026',
     title: 'Website Klinik Gigi',
-    category: 'Interactive Web',
+    // category: 'Interactive Web',
     url: 'https://klinik-seven-silk.vercel.app/',
     image: imgKlinik,
     description: 'Membangun landing page klinik Gigi, menampilkan informasi layanan, jadwal dokter, dan kontak dengan tampilan yang bersih dan responsif.',
@@ -98,7 +98,7 @@ const projects = [
   {
     // year: '2026',
     title: 'Inventori Bengkel',
-    category: 'Management System',
+    // category: 'Management System',
     url: '',
     image: null,
     // description: 'Sistem manajemen suku cadang otomotif terstruktur dengan audit stok dan riwayat keluar-masuk barang secara real-time.',
@@ -383,7 +383,7 @@ function App() {
                     <strong>Backend :</strong> PHP (Laravel, Livewire), Node.js, CodeIgniter 4, RESTful API Development, dan arsitektur MVC.
                   </li>
                   <li className="tech-stack-item">
-                    <strong>Database :</strong> MySQL / MariaDB / Postgree (perancangan relasional, normalisasi data, query optimization), Firebase &amp; Supabase.
+                    <strong>Database :</strong> MySQL / MariaDB / PostgreSQL (perancangan relasional, normalisasi data, query optimization), Firebase &amp; Supabase.
                   </li>
                   <li className="tech-stack-item">
                     <strong>Frontend dasar :</strong> React.js, Vite, JavaScript, Dart,Tailwind CSS, Bootstrap.
@@ -421,7 +421,7 @@ function App() {
                   </div>
 
                   <div className="aww-project-info">
-                    <span className="aww-project-cat">{proj.category}</span>
+                    {/* <span className="aww-project-cat">{proj.category}</span> */}
                     <h3 className="aww-project-title">{proj.title}</h3>
                     <p className="aww-project-desc">{proj.description}</p>
 

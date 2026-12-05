@@ -12,6 +12,7 @@ import mtcnaCert from './assets/img/MTCNA.jpg'
 
 import imgLazisnu from './assets/img/gambar_lazisnu.webp'
 import imgKlinik from './assets/img/gambar_klinik.webp'
+import imgBimbel from './assets/img/gambar_bimbel.webp'
 import imgTugasAkhir from './assets/img/gambar_sistempengelolaantugasakhir.webp'
 import imgAkreditasi from './assets/img/gambar_sistemakreditasi.webp'
 
@@ -85,6 +86,15 @@ const projects = [
     image: imgAkreditasi,
     description: 'Membangun sistem pengelolaan data akreditasi Jurusan Komputer dan Bisnis PNC, dilengkapi visualisasi data interaktif untuk memudahkan pelaporan dan monitoring standar akreditasi.',
     tech: ['Laravel', 'Livewire', 'Chart.js', 'MySQL'],
+  },
+  {
+    // year: '2026',
+    title: 'Website Bimbel',
+    // category: 'Interactive Web',
+    url: 'https://batirsinau.web.id/',
+    image: imgBimbel,
+    description: 'Membangun Website Bimbel yang di dalamnya terdapat sistem pengelolaan data terkait pembelajaran dan pembayaran administrasi tampilan yang responsif.',
+    tech: ['Laravel','PHP' ,'Javascript' , 'Tailwind'],
   },
   {
     // year: '2026',
@@ -464,6 +474,34 @@ function App() {
             </div>
 
             <div className="experience-clean-list">
+              <div className="experience-row">
+                <div className="exp-period-col">
+                  <div>Oktober - Sekarang</div>
+                  <span className="exp-badge">Magang / Internship</span>
+                </div>
+
+                <div className="exp-main-col">
+                  <h3>Content Creator</h3>
+                  <a
+                    href="https://siagapeduli.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="exp-company-link"
+                  >
+                    Siaga Peduli <ArrowUpRight />
+                  </a>
+                  <p className="exp-desc">
+                    Membuat konten, mendokumentasi kegiatan dan membuat desain flayer untuk kebutuhan media sosial
+                  </p>
+                  <div className="aww-pills">
+                    <span className="aww-pill">Kreatif</span>
+                    <span className="aww-pill">Capcut</span>
+                    <span className="aww-pill">Canva</span>
+                    <span className="aww-pill">Figma</span>
+                  </div>
+                </div>
+              </div>
+
               <div className="experience-row">
                 <div className="exp-period-col">
                   <div>Agustus - Desember 2025</div>

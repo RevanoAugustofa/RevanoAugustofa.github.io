@@ -15,7 +15,7 @@ import imgKlinik from './assets/img/gambar_klinik.webp'
 import imgBimbel from './assets/img/gambar_bimbel.webp'
 import imgTugasAkhir from './assets/img/gambar_sistempengelolaantugasakhir.webp'
 import imgAkreditasi from './assets/img/gambar_sistemakreditasi.webp'
-
+import imgBengkel from './assets/img/gambar_inventoribengkel.webp'
 // Icons
 const GithubIcon = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
@@ -80,11 +80,11 @@ const projects = [
   },
   {
     // year: '2026',
-    title: 'Sistem Akreditasi Jurusan PNC',
+    title: 'Sistem Akreditasi Prodi TI',
     category: 'Data Dashboard',
     url: '',
     image: imgAkreditasi,
-    description: 'Membangun sistem pengelolaan data akreditasi Jurusan Komputer dan Bisnis PNC, dilengkapi visualisasi data interaktif untuk memudahkan pelaporan dan monitoring standar akreditasi.',
+    description: 'Membangun sistem pengelolaan data akreditasi Prodi Teknik Informatika PNC, dilengkapi visualisasi data interaktif untuk memudahkan pelaporan dan monitoring standar akreditasi.',
     tech: ['Laravel', 'Livewire', 'Chart.js', 'MySQL'],
   },
   {
@@ -110,7 +110,7 @@ const projects = [
     title: 'Inventori Bengkel',
     // category: 'Management System',
     url: '',
-    image: null,
+    image: imgBengkel,
     // description: 'Sistem manajemen suku cadang otomotif terstruktur dengan audit stok dan riwayat keluar-masuk barang secara real-time.',
     description: 'In Progress.',
     tech: ['React', 'Node.js', 'Supabase'],
